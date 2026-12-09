@@ -5,8 +5,7 @@
 
 <p align="center">
   <img src="https://vercel.app" alt="Top Languages" width="60%" />
-</p> 
-
+</p>
 ## Contact
 
 - **Email:** [qsor.contact@gmail.com](mailto:qsor.contact@gmail.com)
