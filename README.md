@@ -1,7 +1,4 @@
-##  Trophies
-
-[![trophy](https://github-profile-trophy-tawny.vercel.app/?username=qsor&theme=onedark&no-frame=true&row=1&column=7&margin-w=15)](https://github.com/ryo-ma/github-profile-trophy)
-
+[![GitHub Streak](https://streak-stats.demolab.com?user=qsor&theme=onedark&hide_border=true&background=0d1117&ring=58a6ff&fire=ff6b35&currStreakLabel=ffffff)](https://git.io/streak-stats)
 ### contact
 
 * **Telegram:** [@tocue](https://t.me)
