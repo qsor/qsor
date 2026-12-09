@@ -11,7 +11,7 @@
 
 ---
 
-### Contact
+### contact
 
-* **Telegram:** [@tocue](https://t.me/tocue)
+* **Telegram:** [@tocue](https://t.me)
 * **Email:** [qsor.contact@gmail.com](mailto:qsor.contact@gmail.com)
