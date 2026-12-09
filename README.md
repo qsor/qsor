@@ -1,5 +1,7 @@
-[![trophy](https://github-profile-trophy.vercel.app/?username=ryo-ma)](https://github.com/ryo-ma/github-profile-trophy)
----
+## Trophies
+
+[![trophy](https://github-profile-trophy.vercel.app/?username=qsor&theme=onedark&no-frame=true&row=1&column=7)](https://github.com/ryo-ma/github-profile-trophy)
+
 
 ### contact
 
